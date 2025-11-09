@@ -370,7 +370,7 @@ export default function LoginPage() {
         className="bg-gray-800 p-8 rounded-2xl shadow-lg w-full max-w-md space-y-6 border border-gray-700"
       >
         <h1 className="text-3xl font-bold text-center text-purple-400">
-          Neural System
+         Extrude - Neural System
         </h1>
         <p className="text-center text-gray-400 text-sm">
           Sign in to access your dashboard
